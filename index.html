@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio - Vaishnavi Modi</title>
+    <link rel="stylesheet" href="stlye.css" />
+    <script src="https://kit.fontawesome.com/66aa7c98b3.js" crossorigin="anonymous"></script>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js" integrity="sha256-/xUj+3OJU5yExlq6GSYGSHk7tPXikynS7ogEvDej/m4=" crossorigin="anonymous"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="navbar-container container">
+                <h1 class="navbar-brand">Vaishnavi Modi</h1>
+                <button class="mobile-menu-toggle" id="mobileToggle">
+                    <i class="fas fa-bars"></i>
+                </button>
+                <ul class="menu-items" id="menuItems">
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#my-works">Portfolio</a></li>
+                    <li><a href="#contact-me">Contact</a></li>
+                </ul>
+            </div>
+        </nav>
+        <div class="home-content" id="home-page">
+            <h1 class="home-title">Hi, I'm Vaishnavi</h1>
+            <p class="home-subtitle">A JAVA FULL STACK DEVELOPER</p>
+            <a href="#about" class="scroll-down"><i class="fas fa-angle-down"></i></a>
+        </div>
+    </header>
+
+    <!-- About Section -->
+    <section class="about-me" id="about">
+        <div class="container about-container">
+            <div class="left-content">
+                <h1>About Me</h1>
+                <img src="img.jpg" alt="Vaishnavi" />
+                <p>"Java Full Stack Developer skilled in Java, SQL, React, HTML, CSS, and JavaScript, with expertise in developing responsive UIs and robust backend systems.</p>
+                <a href="#my-works" class="btn">Check out my work <i class="fas fa-arrow-right"></i></a>
+            </div>
+            <div class="right-content">
+                <h1>My Skills</h1>
+                <div class="skills-bar" id="skillsBar">
+                    <div class="bar">
+                        <div class="info">
+                            <span>HTML</span>
+                            <span>90%</span>
+                        </div>
+                        <div class="progress-line"><span class="html"></span></div>
+                    </div>
+                    <div class="bar">
+                        <div class="info">
+                            <span>CSS</span>
+                            <span>80%</span>
+                        </div>
+                        <div class="progress-line"><span class="css"></span></div>
+                    </div>
+                    <div class="bar">
+                        <div class="info">
+                            <span>JavaScript</span>
+                            <span>75%</span>
+                        </div>
+                        <div class="progress-line"><span class="bootstrap"></span></div>
+                    </div>
+                    <div class="bar">
+                        <div class="info">
+                            <span>Java</span>
+                            <span>90%</span>
+                        </div>
+                        <div class="progress-line"><span class="javascript"></span></div>
+                    </div>
+                    <div class="bar">
+                        <div class="info">
+                            <span>C Programming</span>
+                            <span>90%</span>
+                        </div>
+                        <div class="progress-line"><span class="bootstrap"></span></div>
+                        <div class="bar">
+                            <div class="info">
+                                <span>SQL </span>
+                                <span>65%</span>
+                            </div>
+                            <div class="progress-line"><span class="bootstrap"></span></div>
+                            <div class="bar">
+                                <div class="info">
+                                    <span>React</span>
+                                    <span>65%</span>
+                                </div>
+                                <div class="progress-line"><span class="c"></span></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="my-works">
+        <div class="container portfolio-container">
+            <h1>Portfolio</h1>
+            <div class="portfolio-content">
+                <div class="proj-card">
+                    <img src="covid.jpg" alt="COIVD-19_DATA_ANALYSIS">
+                    <div class="proj-info">
+                        <div>
+                            <i class="fab fa-html5"></i>
+                            <i class="fab fa-css3-alt"></i>
+                            <i class="fab fa-js"></i>
+                        </div>
+                        <h2>COIVD-19_DATA_ANALYSIS</h2>
+                        <p>Built using Python</p>
+                        <div class="proj-buttons">
+                            <a href="https://github.com/vaishnavimodi30/COIVD-19_DATA_ANALYSIS.git" target="_blank" class="btn">View Source</a>
+                            <a href="https://github.com/vaishnavimodi30/COIVD-19_DATA_ANALYSIS.git" target="_blank" class="btn">Try it Live</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="proj-card">
+                    <img src="text.jpg" alt="text-to-speech">
+                    <div class="proj-info">
+                        <div>
+                            <i class="fab fa-html5"></i>
+                            <i class="fab fa-css3-alt"></i>
+                        </div>
+                        <h2>Text to Speech Converter</h2>
+                        <p>Built using HTML, CSS</p>
+                        <div class="proj-buttons">
+                            <a href="https://github.com/vaishnavimodi30/text-to-speech.git" target="_blank" class="btn">View Source</a>
+                            <a href="https://github.com/vaishnavimodi30/text-to-speech.git" target="_blank" class="btn">Try it Live</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <a href="https://github.com/vaishnavimodi30" target="_blank" class="btn more-btn">More on GitHub</a>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact-me">
+        <div class="container contact-container">
+            <h2>Contact Me</h2>
+            <p>Email: <a href="mailto:vaishnavimodi30@gmail.com">vaishnavimodi30@gmail.com</a></p>
+            <p>Or find me on:</p>
+            <div class="social-links">
+                <a href="https://www.linkedin.com/in/vaishnavi-modi-32a101260" target="_blank" class="fab fa-linkedin"></i> LinkedIn</a>
+
+                <a href="https://github.com/vaishnavimodi30" target="_blank"><i class="fab fa-github"></i> GitHub</a>
+            </div>
+        </div>
+    </section>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
